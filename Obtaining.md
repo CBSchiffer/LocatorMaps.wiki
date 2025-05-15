@@ -6,7 +6,7 @@ However, this will provide an empty locator map. To specify the structure for th
 
 `/give @s locatormaps:locator_map[locatormaps:structure_key="{structure}"]`
 
-More details on the various configuration options here
+More details on the various configuration options [here](Configuration)
 
 For example, you can obtain a map to a Desert Pyramid with:
 
