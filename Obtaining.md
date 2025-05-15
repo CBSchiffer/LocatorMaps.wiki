@@ -1,4 +1,4 @@
-You can obtain a locator map with the /give command:
+Locator Maps are not available in the creative menu by default. You can obtain a locator map with the /give command:
 
 `/give @s locatormaps:locator_map`
 
