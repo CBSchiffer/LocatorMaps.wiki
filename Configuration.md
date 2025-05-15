@@ -18,7 +18,7 @@ Fairly self explanatory. Specifies how many chunks around the player the map may
 Again, note that if the Structure Key is not specified, the map will not function.
 
 # Map Show Coordinates
-This specified if the map should display the coordinates of the structure. If enabled, it will display in the description of the map the X and Z coordinates of the located structure. If disabled, the coordinates will not be shown. Coordinates are shown by default. This can be set like so:
+This specifies if the map should display the coordinates of the structure. If enabled, it will display in the description of the map the X and Z coordinates of the located structure. If disabled, the coordinates will not be shown. Coordinates are shown by default. This can be set like so:
 
 `/give @s locatormaps:locator_map[locatormaps:map_show_coords={true/false}]`
 
