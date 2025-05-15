@@ -28,6 +28,9 @@ Controls whether or not this Locator Map can create a map to a structure that ha
 `/give @s locatormaps:locator_map[locatormaps:allow_duplicate_finds={true/false}]`
 
 By default if you use a map in the same location with allow duplicate finds set to false, each map will point to a different structure:
+
+***
+
 ![Screenshot 2025-05-14 203429](https://github.com/user-attachments/assets/df2aa459-3a90-4ee1-b925-174689cd5877)
 ![Screenshot 2025-05-14 203524](https://github.com/user-attachments/assets/d57bda45-a17f-4490-9113-0b9d57510d37)
 ![Screenshot 2025-05-14 203530](https://github.com/user-attachments/assets/6b43f944-54ac-4082-a2ba-a84d27c44911)
