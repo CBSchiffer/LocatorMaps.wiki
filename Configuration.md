@@ -7,8 +7,14 @@ The provided map should function as intended:
 ![2025-05-14_20 48 02](https://github.com/user-attachments/assets/ade45a8a-865a-400d-afe2-11d176e82f0b)
 ![2025-05-14_20 49 07](https://github.com/user-attachments/assets/f48424d1-4b94-4bb9-971a-5a80638ea341)
 
-**Please note** that in the case of structures existing in another dimension, the map will obviously **not function**. Here in this image, I am attempting to locate a Desert Pyramid, but since I am in the Nether, it is not working:
-![image](https://github.com/user-attachments/assets/9bfc9dde-3e08-414e-af10-401b9694400f)
+Additionally, structure *tags* can be specified, instead of a specific structure. For example if you wanted to locate **any** village instead of a specific type, you could do as follows:
+`/give @s locatormaps:locator_map[locatormaps:structure_key="#minecraft:village"]`
+
+![Generic Village Locator Map](https://github.com/user-attachments/assets/e17188fa-5052-4b3c-9ced-f4b4746878d3)
+
+# Dimension Key
+The `dimension_key` tells the map what dimension the structure belongs in. It defaults to `minecraft:overworld` and cant be used outside the specified dimension. Specify as so:
+`/give @s locatormaps:locator_map[locatormaps:dimension_key="{dimension}"]`
 
 # Locator Range
 Fairly self explanatory. Specifies how many chunks around the player the map may search before failing. The default is a radius of **20,000** chunks, if undefined. You may specify it like so:
@@ -35,5 +41,12 @@ By default if you use a map in the same location with allow duplicate finds set 
 ![Screenshot 2025-05-14 203524](https://github.com/user-attachments/assets/d57bda45-a17f-4490-9113-0b9d57510d37)
 ![Screenshot 2025-05-14 203530](https://github.com/user-attachments/assets/6b43f944-54ac-4082-a2ba-a84d27c44911)
 
+
+# Use Advanced Terrain
+Specifies whether advanced terrain painting should be used on the resulting map (only valid in dimensions other than *The Overworld*). While defaulting to false, if true it will use experimental features to attempt to draw the outlines of surrounding terrain like an overworld explorer map would. Please note that this feature is still work-in-progress and causes significant lag for 30-60secs on use. It can be toggled like so:
+`/give @s locatormaps:locator_map[locatormaps:use_advanced_terrain={true/false}]`
+
+![Without Advanced Terrain](https://github.com/user-attachments/assets/ef615260-d00e-4fb1-a9f8-9baa47b25219)
+![With Advanced Terrain](https://github.com/user-attachments/assets/74cee640-d1b1-46a5-a3c4-44dd5338d9b2)
 
 
